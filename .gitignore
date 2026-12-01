@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+.cache/
+.venv*/
+.pytest_cache/
+reports/glucotype_model.npz
+reports/windows_classified.csv

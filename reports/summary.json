@@ -1,0 +1,41 @@
+{
+  "readings": 105426,
+  "people": 57,
+  "glu_thresholds_mgdl": [
+    59.4,
+    180.0
+  ],
+  "glu_max_gap_minutes": 15.0,
+  "glu_complete_days": 161,
+  "windows_total": 12781,
+  "windows_train": 9633,
+  "explained_variance": 0.7402497541806974,
+  "class_mean_glucose": {
+    "low": 77.45639113582743,
+    "moderate": 95.99071354761516,
+    "severe": 121.46865368450547
+  },
+  "class_counts_train": {
+    "low": 1978,
+    "moderate": 4086,
+    "severe": 3569
+  },
+  "predict_vs_fit_agreement_on_train": 0.9868161528080557,
+  "glucotype_counts": {
+    "moderate": 27,
+    "severe": 23,
+    "low": 7
+  },
+  "laplacian_eigenvalues": [
+    -2.220446049250313e-16,
+    0.018563974713360576,
+    0.03847310580613161,
+    0.06250325944894419,
+    0.08459856217124573,
+    0.10427302469231936,
+    0.11917112700836441,
+    0.13247587581177334,
+    0.13434904128800307,
+    0.1431578026066509
+  ]
+}

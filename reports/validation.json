@@ -1,0 +1,23 @@
+{
+  "ari_vs_authors": 1.0,
+  "label_agreement": 1.0,
+  "explained_variance_ours": 0.7323741259189841,
+  "explained_variance_authors_labels": 0.7323741259189841,
+  "class_mean_glucose_ours": {
+    "low": 77.28056430101884,
+    "moderate": 96.16429832223315,
+    "severe": 122.31901414018205
+  },
+  "glucotype_agreement": 0.9649122807017544,
+  "glucotype_counts_authors": {
+    "moderate": 29,
+    "severe": 22,
+    "low": 6
+  },
+  "fraction_correlation": {
+    "low": 0.998164417811534,
+    "moderate": 0.9954965849046719,
+    "severe": 0.9982919208750616
+  },
+  "holdout_predict_accuracy": 0.94425
+}

@@ -1,0 +1,4 @@
+glucotype,people,auc_per_min,prop_hypo,prop_hyper,mad,sgvp,fasting_proxy
+low,7,82.7318,0.1663,0.0,6.65,0.5369,69.7583
+moderate,27,98.5831,0.0135,0.0266,8.0,0.431,82.935
+severe,23,112.3412,0.0,0.1157,10.6,0.3201,95.7667
